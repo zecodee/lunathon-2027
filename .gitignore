@@ -1,0 +1,57 @@
+# ==========================================
+# File Rahasia & Environment (WAJIB)
+# ==========================================
+.env
+.env.*
+!.env.example
+*.env
+
+# ==========================================
+# OS & IDE / Editor
+# ==========================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==========================================
+# Frontend (React / Node.js)
+# ==========================================
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.next/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==========================================
+# Backend (Laravel / PHP)
+# ==========================================
+backend/vendor/
+backend/public/hot
+backend/public/storage
+backend/storage/*.key
+backend/bootstrap/cache/*
+!backend/bootstrap/cache/.gitignore
+
+# ==========================================
+# Rust Service (Cargo)
+# ==========================================
+rust-service/target/
+rust-service/Cargo.lock
+
+# ==========================================
+# File Media Besar & Bahan Lomba
+# ==========================================
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.zip
+*.rar
+*.psd
+*.ai
