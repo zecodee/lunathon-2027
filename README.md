@@ -3,32 +3,13 @@
 
 <div align="center">
 
-  <!-- Animated Typing Subtitle -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00B4D8&center=true&vCenter=true&width=600&lines=Building+an+Autonomous+AI+Agent+Platform;React+%2B+Laravel+%2B+Rust+Microservice;7-Day+Hackathon+Warriors+%F0%9F%A7%8A" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00B4D8&center=true&vCenter=true&width=600&lines=Lunathon+2027;Tim+Glacier~!!;7-Day+Hackathon+Warriors" alt="Typing SVG" />
   </a>
 
   <br />
 
-  <!-- Foto Tim Glacier dengan Frame Estetik -->
   <img src="docs/images/glacier.jpg" alt="Tim Glacier" width="360" style="border-radius: 20px; border: 3px solid #00b4d8;" />
-
-  <br /><br />
-
-  <!-- Tech Stack Badges -->
-  <p>
-    <img src="https://img.shields.io/badge/Frontend-React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-    <img src="https://img.shields.io/badge/Backend-Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
-    <img src="https://img.shields.io/badge/Engine-Rust-000000?style=for-the-badge&logo=rust&logoColor=DEA584" alt="Rust" />
-    <img src="https://img.shields.io/badge/AI-Autonomous%20Agent-4285F4?style=for-the-badge&logo=google-gemini&logoColor=white" alt="AI Agent" />
-  </p>
-
-  <p>
-    <a href="#-the-squad"><b>Squad 👥 </b></a> •
-    <a href="#-arsitektur-proyek"><b>Arsitektur 🏗️ </b></a> •
-    <a href="LINK_FIGMA_KALIAN"><b>Figma 🎨 </b></a> •
-    <a href="LINK_GDRIVE_KALIAN"><b>Bahan Lomba 📁 </b></a>
-  </p>
 
 </div>
 
