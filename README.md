@@ -11,6 +11,9 @@
 
   <img src="docs/images/glacier.jpg" alt="Tim Glacier" width="360" style="border-radius: 20px; border: 3px solid #00b4d8;" />
 
+  <br />
+  <br />
+
 </div>
 
 ---
