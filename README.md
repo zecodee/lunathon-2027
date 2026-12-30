@@ -1,5 +1,5 @@
 <!-- Animated Wave Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:023e8a,50:0077b6,100:00b4d8&height=200&section=header&text=TIM%20GLACIER&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Cool%20Minds.%20Autonomous%20Code.&descAlignY=58&descSize=22&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:023e8a,50:0077b6,100:00b4d8&height=200&section=header&text=TIM%20GLACIER&fontSize=70&fontColor=ffffff&fontAlignY=38" width="100%" />
 
 <div align="center">
 
